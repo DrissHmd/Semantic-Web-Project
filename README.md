@@ -22,18 +22,18 @@ Liste des tâches :
 
 Structure du projet : 
 
-src/
- extraction/
- transformation/
- musicbrainz/
- validation/
- web/
- sparql/
+- src/
+ - extraction/
+ - transformation/
+ - musicbrainz/
+ - validation/
+ - web/
+ - sparql/
 
-ontology/ (Fichiers Turtle)
+- ontology/ (Fichiers Turtle)
 
-data/ (Knowledge Graph)
+- data/ (Knowledge Graph)
 
-shapes/ (SHACL)
+- shapes/ (SHACL)
  
-README.md
+- README.md
