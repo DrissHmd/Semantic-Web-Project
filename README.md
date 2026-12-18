@@ -23,8 +23,8 @@ Liste des tâches :
 Structure du projet : 
 
 - src/
- - extraction/
- - transformation/
+    extraction/
+    transformation/
  - musicbrainz/
  - validation/
  - web/
