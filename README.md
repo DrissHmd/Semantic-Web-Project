@@ -19,3 +19,21 @@ Liste des tâches :
 - Choix des classes et propriétés RDF.
 - Définition des URI des entités.
 - Documentation et rapport.
+
+Structure du projet : 
+
+src/
+ extraction/
+ transformation/
+ musicbrainz/
+ validation/
+ web/
+ sparql/
+
+ontology/ (Fichiers Turtle)
+
+data/ (Knowledge Graph)
+
+shapes/ (SHACL)
+ 
+README.md
