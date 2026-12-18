@@ -1,0 +1,574 @@
+{
+  "single": {
+    "count": 33,
+    "pages": [
+      "(If You're Not In It for Love) I'm Outta Here!",
+      "Any Man Of Mine",
+      "Come On Over (song)",
+      "Dance With The One That Brought You",
+      "Don't!",
+      "Don't Be Stupid (You Know I Love You)",
+      "Forever And For Always",
+      "From This Moment On",
+      "God Bless The Child",
+      "Home Ain't Where His Heart Is (Anymore)",
+      "Honey, I'm Home",
+      "I'm Gonna Getcha Good!",
+      "I'm Holdin' On To Love (To Save My Life)",
+      "I Ain't No Quitter",
+      "Ka-Ching!",
+      "Life's About To Get Good",
+      "Love Gets Me Every Time",
+      "No One Needs To Know",
+      "Rock This Country!",
+      "Shoes",
+      "Swingin' With My Eyes Closed",
+      "Thank You Baby! (For Makin' Someday Come So Soon)",
+      "That Don't Impress Me Much",
+      "Today Is Your Day",
+      "Up! (song)",
+      "What Made You Say That",
+      "When",
+      "When You Kiss Me",
+      "Whose Bed Have Your Boots Been Under",
+      "You're Still The One",
+      "You've Got A Way",
+      "You Lay A Whole Lot A Love On Me",
+      "You Win My Love"
+    ],
+    "params": {
+      "title1": 31,
+      "image1": 31,
+      "album": 32,
+      "b-side": 21,
+      "released": 33,
+      "studio": 29,
+      "genre": 28,
+      "length": 33,
+      "labels": 32,
+      "songwriters": 31,
+      "producers": 33,
+      "cover": 33,
+      "a-side": 3,
+      "recorded": 11,
+      "name": 4,
+      "album link": 2,
+      "writer": 2
+    }
+  },
+  "song": {
+    "count": 71,
+    "pages": [
+      "(Wanna Get To Know You) That Good!",
+      "Ain't No Particular Way",
+      "All Fired Up, No Place To Go",
+      "Because Of You",
+      "Best Friend",
+      "Bite My Lip",
+      "Bone Dry",
+      "C'est la vie",
+      "Dirty Rosie",
+      "Don't Give Me That (Once Over)",
+      "Done & Dusted",
+      "Down The Middle",
+      "Faded Blue Jeans",
+      "For The Love Of Him",
+      "Half Breed",
+      "Hate That Way",
+      "Hate To Love",
+      "I'd Be Loving Me",
+      "I'm Jealous",
+      "I'm Not In The Mood (To Say No)",
+      "I Ain't Goin' Down",
+      "I Ain't Gonna Eat Out My Heart Anymore",
+      "I Won't Leave You Lonely!",
+      "If It Don't Take Two",
+      "In My Car (I'll Be The Driver)",
+      "Is There Life After Love?",
+      "It's Alright",
+      "Juanita",
+      "Legends Never Die",
+      "Let's Kiss And Make Up",
+      "Light Of My Life",
+      "Little Miss Twain (song)",
+      "Lost My Heart",
+      "Love",
+      "Luv Eyes",
+      "Man! I Feel Like A Woman",
+      "Nah!",
+      "New Love",
+      "Northern Town",
+      "Not Just A Girl",
+      "On Three",
+      "Out Of My Life",
+      "Problematic",
+      "Quit My Life",
+      "Raining On Our Love",
+      "Rhythm Made Me Do It",
+      "Right Time",
+      "Rockstars",
+      "Roll Me On The River",
+      "Santa Baby",
+      "Scary Thing",
+      "Send It With Love",
+      "Stranger Things",
+      "Take It To The River",
+      "That's The Money",
+      "The Heart Is Blind",
+      "The Woman In Me (Needs The Man In You)",
+      "There Goes The Neighborhood",
+      "Two Hearts One Love",
+      "Unhealthy",
+      "Waiter! Bring Me Waiter!",
+      "Wanted Man",
+      "We Got Something They Don't",
+      "We Just Met",
+      "What A Way To Wanna Be!",
+      "Whatever You Do! Don't!",
+      "Where Do You Think You're Going",
+      "White Christmas",
+      "Who's Gonna Be Your Girl",
+      "Wild And Wicked",
+      "You Can't Buy Love"
+    ],
+    "params": {
+      "cover": 71,
+      "album": 71,
+      "released": 71,
+      "recorded": 53,
+      "genre": 57,
+      "length": 60,
+      "labels": 69,
+      "songwriters": 64,
+      "producers": 65,
+      "image1": 22,
+      "name": 13,
+      "featured": 7,
+      "studio": 5,
+      "b-side": 2,
+      "album link": 1,
+      "writer": 1
+    }
+  },
+  "song/single": {
+    "count": 29,
+    "pages": [
+      "All In All",
+      "Black Eyes, Blue Tears",
+      "Brand New",
+      "Crime Of The Century",
+      "Forget Me",
+      "Giddy Up!",
+      "God Ain't Gonna Getcha For That",
+      "Got A Hold On Me",
+      "Got It Good",
+      "Hole In The Bottle",
+      "Home Now",
+      "I'm Alright",
+      "If You Wanna Touch Her, Ask!",
+      "Inhale/Exhale Air",
+      "It Only Hurts When I'm Breathing",
+      "Last Day Of Summer",
+      "Leaving Is The Only Way Out",
+      "More Fun",
+      "Number One",
+      "Party For Two",
+      "Poor Me",
+      "Pretty Liar",
+      "Queen Of Me (song)",
+      "She's Not Just A Pretty Face",
+      "Soldier",
+      "Still Under The Weather",
+      "The Hardest Stone",
+      "Waking Up Dreaming",
+      "When He Leaves You"
+    ],
+    "params": {
+      "image1": 27,
+      "album": 29,
+      "released": 29,
+      "genre": 29,
+      "length": 29,
+      "labels": 29,
+      "songwriters": 29,
+      "producers": 28,
+      "cover": 29,
+      "recorded": 9,
+      "studio": 10,
+      "title1": 5,
+      "b-side": 2,
+      "name": 1
+    }
+  },
+  "artist": {
+    "count": 18,
+    "pages": [
+      "Anne-Marie",
+      "Billy Currington",
+      "Billy Ray Cyrus",
+      "Brandi Carlile",
+      "Bryan White",
+      "Harry Hinde",
+      "Jake Gosling",
+      "Josh Homme",
+      "Kelsea Ballerini",
+      "Mark McGarth",
+      "Michael Bublé",
+      "Mutt Lange",
+      "Norro Wilson",
+      "Orville Peck",
+      "Sabrina Carpenter",
+      "Sam Hogin",
+      "Shania Twain",
+      "Tanya Tucker"
+    ],
+    "params": {
+      "image1": 16,
+      "name": 17,
+      "born": 16,
+      "birthplace": 17,
+      "occupations": 17,
+      "years_active": 16,
+      "works": 4,
+      "genres": 15,
+      "labels": 13,
+      "instruments": 12,
+      "gender": 10,
+      "hair_color": 8,
+      "eye_color": 4,
+      "spouse": 8,
+      "children": 5,
+      "title1": 18,
+      "alma_master": 4,
+      "formerly_of": 2,
+      "member_of": 2,
+      "height": 2,
+      "died": 2,
+      "place_of_death": 1,
+      "signature": 1
+    }
+  },
+  "movie": {
+    "count": 4,
+    "pages": [
+      "Beauty And The Beast: A 30th Celebration",
+      "Easy's Waltz",
+      "I Still Believe",
+      "Trading Paint"
+    ],
+    "params": {
+      "image1": 3,
+      "directed_by": 4,
+      "produced_by": 4,
+      "starring": 4,
+      "cinematography": 4,
+      "edited_by": 4,
+      "production_companies": 4,
+      "released": 4,
+      "length": 4,
+      "country": 4,
+      "language": 4,
+      "written_by": 2,
+      "music_by": 3,
+      "distributed_by": 2,
+      "box_office": 2
+    }
+  },
+  "disambiguation": {
+    "count": 5,
+    "pages": [
+      "Come On Over",
+      "Little Miss Twain",
+      "Queen Of Me",
+      "The Woman In Me",
+      "Up!"
+    ],
+    "params": {
+      "article1": 5,
+      "description1": 5,
+      "article2": 5,
+      "description2": 5
+    }
+  },
+  "studio_album": {
+    "count": 10,
+    "pages": [
+      "Come On Over (album)",
+      "Greatest Hits",
+      "Little Miss Twain (album)",
+      "Not Just A Girl (The Highlights)",
+      "Now",
+      "Queen Of Me (album)",
+      "Shania: The Queen Of Country Pop",
+      "Shania Twain (album)",
+      "The Woman In Me (album)",
+      "Up! (album)"
+    ],
+    "params": {
+      "title1": 10,
+      "image1": 10,
+      "released": 10,
+      "studio": 6,
+      "genre": 10,
+      "length": 9,
+      "labels": 10,
+      "producers": 9,
+      "recorded": 6,
+      "songwriters": 2,
+      "image2": 2
+    }
+  },
+  "world_tour": {
+    "count": 7,
+    "pages": [
+      "Come On Over - All The Hits",
+      "Let's Go! (residency)",
+      "Now Tour",
+      "Queen Of Me Tour",
+      "Rock This Country Tour",
+      "Shania: Still The One",
+      "Up! Tour"
+    ],
+    "params": {
+      "image1": 7,
+      "location": 3,
+      "venue": 3,
+      "start_date": 7,
+      "end_date": 7,
+      "legs": 7,
+      "no._of_shows": 7,
+      "title1": 1,
+      "box_office": 6,
+      "associated_album": 3,
+      "row8": 1,
+      "attendance": 1
+    }
+  },
+  "world tour": {
+    "count": 1,
+    "pages": [
+      "Come On Over Tour"
+    ],
+    "params": {
+      "image1": 1,
+      "location": 1,
+      "associated_album": 1,
+      "start_date": 1,
+      "end_date": 1,
+      "legs": 1,
+      "no._of_shows": 1,
+      "box_office": 1
+    }
+  },
+  "cquote": {
+    "count": 1,
+    "pages": [
+      "Dirty Rosie"
+    ],
+    "params": {
+      "1": 1,
+      "4": 1
+    }
+  },
+  "lyrics": {
+    "count": 1,
+    "pages": [
+      "Dirty Rosie"
+    ],
+    "params": {
+      "1": 1,
+      "lyrics": 1
+    }
+  },
+  "wikipedia": {
+    "count": 4,
+    "pages": [
+      "From This Moment On",
+      "Man! I Feel Like A Woman",
+      "That Don't Impress Me Much",
+      "You're Still The One"
+    ],
+    "params": {}
+  },
+  "displaytitle:little miss twain": {
+    "count": 2,
+    "pages": [
+      "Little Miss Twain (album)",
+      "Little Miss Twain (song)"
+    ],
+    "params": {}
+  },
+  "youtube_channel": {
+    "count": 1,
+    "pages": [
+      "ShaniaTwainVEVO"
+    ],
+    "params": {
+      "image1": 1,
+      "number_of_videos": 1,
+      "name": 1,
+      "handle": 1,
+      "date_joined": 1,
+      "subscribers": 1,
+      "image2": 1,
+      "image3": 1
+    }
+  },
+  "video_album": {
+    "count": 4,
+    "pages": [
+      "Shania Twain: Live",
+      "The Platinum Collection",
+      "The Specials",
+      "Up! Live in Chicago"
+    ],
+    "params": {
+      "image1": 4,
+      "released": 4,
+      "recorded": 3,
+      "venue": 2,
+      "genre": 3,
+      "length": 4,
+      "labels": 4,
+      "director": 4,
+      "producer": 1
+    }
+  },
+  "youtube channel": {
+    "count": 1,
+    "pages": [
+      "Shania Twain (channel)"
+    ],
+    "params": {
+      "title1": 1,
+      "name": 1,
+      "handle": 1,
+      "date_joined": 1,
+      "subscribers": 1,
+      "image2": 1,
+      "row1": 1,
+      "image1": 1,
+      "image3": 1
+    }
+  },
+  "in progress": {
+    "count": 1,
+    "pages": [
+      "Shania Twain Wiki"
+    ],
+    "params": {}
+  },
+  "w:countryfooter": {
+    "count": 1,
+    "pages": [
+      "Shania Twain Wiki"
+    ],
+    "params": {}
+  },
+  "live album": {
+    "count": 1,
+    "pages": [
+      "Still The One: Live From Vegas"
+    ],
+    "params": {
+      "image1": 1,
+      "released": 1,
+      "venue": 1,
+      "length": 1,
+      "labels": 1
+    }
+  },
+  "demo album": {
+    "count": 1,
+    "pages": [
+      "The Complete Limelight Sessions"
+    ],
+    "params": {
+      "image1": 1,
+      "released": 1,
+      "recorded": 1,
+      "length": 1,
+      "labels": 1,
+      "producer": 1,
+      "title1": 1
+    }
+  },
+  "band": {
+    "count": 1,
+    "pages": [
+      "The War And Treaty"
+    ],
+    "params": {
+      "image1": 1,
+      "members": 1,
+      "origin": 1,
+      "genres": 1,
+      "years_active": 1,
+      "labels": 1,
+      "works": 1
+    }
+  },
+  "displaytitle:up!": {
+    "count": 2,
+    "pages": [
+      "Up! (album)",
+      "Up! (song)"
+    ],
+    "params": {}
+  },
+  "video album": {
+    "count": 1,
+    "pages": [
+      "Up! Close and Personal"
+    ],
+    "params": {
+      "image1": 1,
+      "released": 1,
+      "recorded": 1,
+      "length": 1,
+      "labels": 1,
+      "director": 1,
+      "producer": 1
+    }
+  },
+  "live_album": {
+    "count": 1,
+    "pages": [
+      "VH1 Divas"
+    ],
+    "params": {
+      "image1": 1,
+      "released": 1,
+      "labels": 1,
+      "recorded": 1,
+      "genre": 1
+    }
+  },
+  "stub": {
+    "count": 1,
+    "pages": [
+      "Who Do You Love"
+    ],
+    "params": {}
+  },
+  "tv series": {
+    "count": 1,
+    "pages": [
+      "Why Not? with Shania Twain"
+    ],
+    "params": {
+      "image1": 1,
+      "genre": 1,
+      "starring": 1,
+      "country_of_origin": 1,
+      "original_language": 1,
+      "no._of_seasons": 1,
+      "no._of_episodes": 1,
+      "executive_producers": 1,
+      "running_time": 1,
+      "production_company": 1,
+      "network": 1,
+      "release": 1
+    }
+  }
+}
